@@ -1,0 +1,5 @@
+# auto normalization
+* text=auto
+
+# lf normalization
+*.json text eol=lf
